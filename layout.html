@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Măsurări și Instrumentație pentru Inginerie medicală. Capitole, laboratoare și simulări în limba română.">
+  <title>Măsurări și Instrumentație · Hub de învățare</title>
+  <style>@@CSS@@</style>
+</head>
+<body>
+<a class="skip" href="#continut">Mergi la conținut</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#acasa">
+      <span class="brand-icon" aria-hidden="true">
+        <canvas id="brand-mark" width="256" height="256"></canvas>
+        <span class="brand-signal-window"><canvas id="brand-sine" width="352" height="88"></canvas></span>
+      </span>
+      <span>Măsurări și Instrumentație<small>Facultatea de Știința și Ingineria Materialelor</small></span>
+    </a>
+    <section id="contact" class="header-contact" aria-label="Contact" tabindex="-1">
+      <address>
+        <strong>As. Dr. Ing. Iulian-Teodor VOICILĂ</strong>
+        <div class="contact-details"><a href="mailto:Iulian.voicila@upb.ro">Iulian.voicila@upb.ro</a><span>Birou EB128</span></div>
+      </address>
+    </section>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Secțiunile hubului">
+  <div class="wrap nav-inner">
+    <a href="#acasa" data-nav="acasa">Prezentare</a>
+    <a href="#capitole" data-nav="capitole">Capitole</a>
+    <a href="#laboratoare" data-nav="laboratoare">Laboratoare</a>
+    <a href="#simulari" data-nav="simulari">Simulări</a>
+    <a href="#bio" data-nav="bio">Aplicații biomedicale</a>
+    <a href="#verificare" data-nav="verificare">Autoevaluare</a>
+    <a href="#biblioteca" data-nav="biblioteca">Bibliotecă</a>
+  </div>
+</nav>
+<main id="continut" tabindex="-1" class="wrap">
+  <section id="acasa" data-page="acasa">
+    <div id="home-index">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Inginerie medicală</p>
+        <h1>De la mărimea fizică la <em>rezultat.</em></h1>
+        <p>Învață tehnici de măsurare prin exemple rezolvate, simulări și lucrări ghidate. Urmărește un semnal ECG sintetic de la electrozi la afișaj.</p>
+        <div class="actions"><a class="button primary" href="#trasee">Alege un traseu</a><a class="button secondary" href="#laboratoare">Vezi laboratoarele</a></div>
+      </div>
+      <div class="scope">
+        <div class="scope-head"><span>Lanț ECG sintetic</span><button type="button" id="motion">Oprește animația</button></div>
+        <div id="hero-stages" class="stages" role="group" aria-label="Etapele lanțului de măsurare"></div>
+        <canvas id="hero-chart" role="img" aria-label="Semnalul sintetic la etapa aleasă"></canvas>
+        <div id="hero-legend" class="legend"></div>
+        <p id="hero-caption" class="scope-caption" aria-live="polite"></p>
+        <div class="scope-foot"><span id="hero-readout"></span><a id="hero-experiment" class="button secondary" href="#sim-ecg">Deschide etapa în simulator →</a></div>
+      </div>
+    </div>
+    <section class="section-block" id="trasee" aria-labelledby="trasee-title">
+      <div class="section-head"><h2 id="trasee-title" tabindex="-1">Trasee de învățare</h2><p>Alege ce vrei să măsori sau să explici. Fiecare traseu leagă un capitol de trei scenarii, un laborator și o întrebare de control.</p></div>
+      <div class="grid paths" id="paths"></div>
+      <a class="button plain design-start" href="#lab-proiectare-achizitie">Încearcă laboratorul de proiectare →</a>
+    </section>
+    <section class="section-block" aria-labelledby="guide-title">
+      <div class="section-head"><h2 id="guide-title">Cum folosești hubul</h2></div>
+      <div class="grid guide" id="guide"></div>
+    </section>
+    </div>
+    <div id="path-detail" hidden>
+      <a class="button plain path-back" href="#trasee">← Toate traseele</a>
+      <div id="path-list"></div>
+    </div>
+  </section>
+  <section id="capitole" data-page="capitole" hidden>
+    <div id="chapter-index">
+      <header class="page-head"><p class="eyebrow">De la concepte la aplicații</p><h1>Capitole</h1><p>În fiecare capitol găsești o schemă, un exemplu rezolvat și legături către simulări și laboratoare.</p></header>
+      <div id="chapter-index-groups" class="chapter-index-groups"></div>
+    </div>
+    <div id="chapter-detail" class="chapter-detail" hidden>
+      <a class="button plain chapter-back" href="#capitole">← Toate capitolele</a>
+      <div id="chapter-list"></div>
+    </div>
+  </section>
+  <section id="laboratoare" data-page="laboratoare" hidden>
+    <div id="lab-index">
+      <header class="page-head"><p class="eyebrow">Pregătire pentru lucrările practice</p><h1>Laboratoare</h1><p>Alege o lucrare și pornește simulările din pașii ei. Adaugă măsurările de pe grafic și comparațiile A/B în fișa de observații, apoi descarcă fișa. Bifează pașii pentru a relua lucrul de unde ai rămas.</p></header>
+      <p class="lab-progress-link"><a href="#progres-local">Salvează sau importă progresul</a></p>
+      <div id="lab-index-groups" class="lab-index-groups"></div>
+    </div>
+    <div id="lab-detail" class="lab-detail" hidden>
+      <a class="button plain lab-back" href="#laboratoare">← Toate laboratoarele</a>
+      <div id="lab-list"></div>
+    </div>
+  </section>
+  <section id="simulari" data-page="simulari" hidden>
+    <header class="page-head"><p class="eyebrow">Instrumente virtuale</p><h1>Simulări</h1><p>Modifică parametrii pentru a vedea efectul în schemă, pe grafic și în calcule. Reține o configurație ca referință când vrei să compari două măsurări.</p></header>
+    <div id="sim-index">
+      <div class="filters sim-query">
+        <label for="sim-search">Caută o simulare</label>
+        <input id="sim-search" type="search" placeholder="Ex. zgomot ECG, punte de nul, CAD">
+        <label class="sim-lab-filter"><input id="sim-lab-only" type="checkbox"> Doar simulări folosite în laboratoare</label>
+        <div id="sim-filters" class="chips" role="group" aria-label="Filtre pentru simulări"></div>
+      </div>
+      <p class="results" id="sim-count" role="status"></p><div class="grid" id="sim-cards"></div>
+    </div>
+    <div id="sim-detail" hidden></div>
+  </section>
+  <section id="bio" data-page="bio" hidden>
+    <div id="bio-index">
+      <header class="page-head"><p class="eyebrow">Inginerie medicală</p><h1>Aplicații biomedicale</h1><p>Alege o măsurare și urmărește semnalul de la senzor la rezultat. Deschide scenariile din pașii de lucru și compară valorile obținute cu reperele din fiecare aplicație.</p></header>
+      <div id="bio-index-groups" class="bio-index-groups"></div>
+    </div>
+    <div id="bio-detail" class="bio-list" hidden>
+      <a class="button plain bio-back" href="#bio">← Toate aplicațiile</a>
+      <div id="bio-list"></div>
+    </div>
+  </section>
+  <section id="verificare" data-page="verificare" hidden>
+    <header class="page-head"><p class="eyebrow">Exersare cu feedback</p><h1>Autoevaluare</h1><p>Alege o temă și lucrează în listă sau cu o întrebare pe rând. Filtrul „De exersat” reunește întrebările neverificate și pe cele de reluat.</p></header>
+    <div class="quiz-tools">
+      <section class="quiz-progress" aria-labelledby="quiz-progress-title">
+        <div class="quiz-progress-head"><h2 id="quiz-progress-title">Progresul tău</h2><button id="quiz-reset" type="button" class="button plain" disabled>Resetează răspunsurile</button></div>
+        <div class="quiz-bar" aria-hidden="true"><span id="quiz-bar-correct"></span><span id="quiz-bar-retry"></span></div>
+        <p id="quiz-count" role="status"></p>
+        <button id="quiz-review" class="button plain" type="button" hidden>Reia răspunsurile greșite</button>
+        <p><a href="#progres-local">Salvează sau importă progresul</a></p>
+      </section>
+      <div class="quiz-filters">
+        <label for="quiz-topic">Temă<select id="quiz-topic"><option value="">Toate temele</option></select></label>
+        <label for="quiz-state">Stadiu<select id="quiz-state">
+          <option value="all">Toate întrebările</option><option value="practice">De exersat</option><option value="unanswered">Neverificate</option><option value="retry">De reluat</option><option value="correct">Rezolvate corect</option>
+        </select></label>
+        <div id="quiz-display" class="chips quiz-display" role="group" aria-label="Afișarea întrebărilor">
+          <button type="button" class="chip" data-quiz-display="list" aria-pressed="true">Listă</button>
+          <button type="button" class="chip" data-quiz-display="single" aria-pressed="false">O întrebare pe rând</button>
+        </div>
+      </div>
+    </div>
+    <details class="quiz-breakdown"><summary>Progres pe teme</summary><ul id="quiz-theme-progress" role="list"></ul></details>
+    <div class="results" role="status"><p id="quiz-results" tabindex="-1"></p><p id="quiz-extra" hidden>Întrebarea curentă rămâne vizibilă în afara selecției.</p></div>
+    <div id="quiz-list" class="chapter-list"></div>
+    <nav id="quiz-pager" class="quiz-pager" aria-label="Navigare între întrebări" hidden>
+      <a id="quiz-previous" class="button plain">← Anterioara</a>
+      <span id="quiz-position"></span>
+      <a id="quiz-next" class="button plain">Următoarea →</a>
+    </nav>
+  </section>
+  <section id="biblioteca" data-page="biblioteca" hidden>
+    <header class="page-head"><p class="eyebrow">Instrumente și lecturi</p><h1>Bibliotecă</h1><p>Caută simulatoare, instrumente, seturi de date și lecturi. Fiecare fișă include o simulare din hub, disponibilă offline. Sursele online se deschid într-o filă nouă.</p></header>
+    <div class="filters library-query">
+      <label for="library-search">Caută o resursă<input id="library-search" type="search" placeholder="Ex. derivații ECG, Pt 100, NIST"></label>
+      <label for="library-topic">Tema simulării<select id="library-topic"><option value="">Toate temele</option></select></label>
+      <button id="library-reset" type="button" class="button plain" hidden>Șterge filtrele</button>
+      <div id="library-filters" class="chips" role="group" aria-label="Categoria resursei"></div>
+    </div>
+    <p class="results" id="library-count" role="status"></p><div class="grid" id="resources"></div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>Măsurări și Instrumentație</strong><span>POLITEHNICA București · Inginerie medicală</span></div><a href="#contact">Contact ↑</a></div>
+  <div class="wrap progress-footer">
+    <details id="progres-local" class="progress-transfer">
+      <summary>Import și export de progres</summary>
+      <p>Mută fișele și pașii de laborator, măsurările, comparațiile A/B și răspunsurile verificate în alt browser. Importul completează câmpurile libere și adaugă progresul nou.</p>
+      <div class="actions">
+        <button id="progress-download" class="button plain" type="button">Descarcă progresul (.json)</button>
+        <button id="progress-import" class="button plain" type="button">Alege fișierul de import</button>
+        <input id="progress-file" type="file" accept=".json,application/json" hidden>
+      </div>
+      <p id="progress-message" role="status"></p>
+    </details>
+  </div>
+</footer>
+<noscript><p class="wrap">Activează JavaScript pentru simulări, navigare și autoevaluare.</p></noscript>
+<script>@@SCRIPT@@</script>
+</body>
+</html>
+

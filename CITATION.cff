@@ -1,0 +1,28 @@
+cff-version: "1.2.0"
+message: "Dacă folosiți această resursă, citați versiunea consultată."
+title: "MI Learning Hub — Măsurări și Instrumentație pentru Inginerie medicală"
+type: software
+license: CC-BY-4.0
+version: "1.0.0"
+doi: "10.5281/zenodo.24980736"
+authors:
+  - family-names: "Voicilă"
+    given-names: "Iulian-Teodor"
+    orcid: "https://orcid.org/0000-0002-6033-2934"
+    affiliation: "Universitatea Națională de Știință și Tehnologie POLITEHNICA București"
+  - family-names: "Serițan"
+    given-names: "George-Călin"
+    orcid: "https://orcid.org/0000-0001-7009-2615"
+    affiliation: "Universitatea Națională de Știință și Tehnologie POLITEHNICA București"
+abstract: >-
+  Resursă educațională interactivă în limba română pentru disciplina Măsurări și
+  Instrumentație, specializarea Inginerie medicală. Include capitole cu exemple
+  rezolvate, simulatoare, laboratoare ghidate, aplicații biomedicale cu date
+  sintetice și autoevaluare. Aplicația rulează dintr-un fișier HTML autonom.
+keywords:
+  - măsurări și instrumentație
+  - inginerie medicală
+  - metrologie
+  - senzori și traductoare
+  - achiziție de date
+  - simulări interactive
